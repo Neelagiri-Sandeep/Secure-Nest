@@ -27,6 +27,7 @@ const adminSupportRoutes = require('./routes/adminSupportRoutes');
 connectDB();
 
 const app = express();
+app.set("trust proxy", 1);
 
 // ---------------------------------------------------------------------------
 // Security & core middleware
