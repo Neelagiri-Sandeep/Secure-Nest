@@ -19,13 +19,13 @@ const transporter = nodemailer.createTransport({
   socketTimeout: 30000,
 });
 
-// Verify connection configuration on startup (non-blocking)
+/* Verify connection configuration on startup (non-blocking)
 transporter.verify((error) => {
   if (error) {
     console.warn('⚠️  Nodemailer transporter verification failed:', error.message);
   } else {
     console.log('✅ Nodemailer is ready to send emails');
   }
-});
+});*/
 
 module.exports = transporter;
