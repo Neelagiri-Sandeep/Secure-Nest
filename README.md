@@ -24,7 +24,7 @@
 
 Secure Nest is a Full-Stack Secure Authentication & Password Management System developed using the MERN Stack.
 
-The application provides a secure platform for user authentication, encrypted password management, secure note storage, support ticket management, and role-based administration. It implements JWT Authentication, Email OTP Verification, Two-Factor Authentication (2FA), AES-256 Encryption, and Role-Based Access Control (RBAC) to ensure strong security and a seamless user experience.
+The application provides a secure platform for user authentication, encrypted password management, secure note storage, support ticket management, and role-based administration. It implements JWT Authentication, Email OTP Verificationn, Two-Factor Authentication (2FA), AES-256 Encryption, and Role-Based Access Control (RBAC) to ensure strong security and a seamless user experience.
 
 ---
 
